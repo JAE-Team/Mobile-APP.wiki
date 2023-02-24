@@ -4,4 +4,5 @@ Aquesta nova transacció que esta pendent de confirmar-se es crea a la base de d
 
 Un cop hagi comprovat que tot es correcte, podrà acceptar o rebutjar fer aquest pagament. El codi QR a l’aplicació actua com un nexe d’unió entre dos dispositius amb l’aplicació de moneda social per poder fer pagaments i alhora que quedin enregistrats a la base de dades.
 
+Glossari: https://github.com/JAE-Team/NodeJS-API/wiki/Glossari-IETI_Corn
 
