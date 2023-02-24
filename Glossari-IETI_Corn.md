@@ -1,1 +1,1 @@
-{{include:https://github.com/JAE-Team/NodeJS-API/wiki/Glossari-IETI_Corn}}
+include:https://github.com/JAE-Team/NodeJS-API/wiki/Glossari-IETI_Corn
