@@ -1,1 +1,1 @@
-Welcome to the Mobile-APP wiki!
+Aquesta wiki contindrà informació sobre la interfície de la nostra aplicació en mòbil android i el funcionament del procediment de pagament mitjançant codi QR, el qual es fa a través dels dispositius mòbils dels usuaris.
